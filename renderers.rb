@@ -23,6 +23,7 @@ require_relative './hanami-view/nested_name/view'
 require_relative './phlex/phlex_name_component'
 require_relative './phlex/phlex_nested_name_component'
 
+require_relative './p2/p2_test_page'
 require_relative './papercraft/pc_test_page'
 
 require_relative './ruby2html/ruby2html_renderer'
@@ -70,6 +71,7 @@ module Renderers
       trailblazer_cells: proc { view_context.render(html: Name::Cell.new(NameObj.new('Fox Mulder')).().html_safe) },
       hanami_view: proc { view_context.render(html: Name::View.new.call(name: 'Fox Mulder').to_s.html_safe) },
       phlex: proc { view_context.render(PhlexNameComponent.new(name: 'Fox Mulder')) },
+      p2: proc { view_context.render(html: P2TestPage.new.call(name: 'Fox Mulder')).to_s },
       papercraft: proc { view_context.render(html: PCTestPage.new.call(name: 'Fox Mulder')).to_s },
       ruby2html: proc { view_context.render(html: Ruby2htmlRenderer.render(name: 'Fox Mulder')) },
     }

@@ -16,6 +16,7 @@ gem 'cells-erb'
 gem 'hanami-view', require: false
 gem 'phlex-rails'
 gem 'papercraft'
+gem 'p2'
 gem 'ruby2html'
 
 gem 'rubocop-rails_config', '~> 1.16'
