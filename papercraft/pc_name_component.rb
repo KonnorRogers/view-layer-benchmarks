@@ -2,7 +2,7 @@
 
 require_relative 'pc_nested_name_component'
 
-PCNameComponent = ->(name) {
+PCNameComponent = Papercraft.html { |name|
   h1 "hello #{name}"
 
   50.times {
